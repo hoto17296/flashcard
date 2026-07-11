@@ -32,7 +32,14 @@ const App: FC = () => {
   };
 
   const handleStart = (cardSet: CardSet, orderMode: OrderMode) => {
-    const cards = orderMode === "shuffle" ? shuffle(cardSet.cards) : [...cardSet.cards];
+    let cards: Card[];
+    if (orderMode === "random") {
+      cards = shuffle(cardSet.cards).slice(0, cardSet.randomCount ?? cardSet.cards.length);
+    } else if (orderMode === "shuffle") {
+      cards = shuffle(cardSet.cards);
+    } else {
+      cards = [...cardSet.cards];
+    }
     setScreen({ name: "view", cardSet, cards });
   };
 

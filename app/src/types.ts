@@ -10,6 +10,8 @@ export interface CardSet {
   tags?: string[];
   description?: string;
   cards: Card[];
+  /** 指定されている場合、「ランダムN問」モードを選択できる。N=このカード集からランダムに出題する枚数 */
+  randomCount?: number;
 }
 
-export type OrderMode = "sequential" | "shuffle";
+export type OrderMode = "sequential" | "shuffle" | "random";
