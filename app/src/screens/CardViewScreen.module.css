@@ -36,6 +36,12 @@
   font-weight: 700;
   text-align: center;
   line-height: 1.3;
+  width: 100%;
+}
+
+.question svg {
+  display: block;
+  margin: 0 auto;
 }
 
 .answer {

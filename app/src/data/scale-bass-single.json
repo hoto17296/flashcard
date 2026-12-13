@@ -1,0 +1,21 @@
+{
+  "id": "scale-bass-single",
+  "title": "音階 (ヘ音記号, 単音)",
+  "order": 20,
+  "tags": ["音楽"],
+  "description": "ヘ音記号の五線譜で、低いファから真ん中のドまでの音の読み方を覚えよう",
+  "cards": [
+    { "question": { "type": "music_note", "clef": "bass", "note": ["F2"] }, "answer": "ファ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["G2"] }, "answer": "ソ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["A2"] }, "answer": "ラ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["B2"] }, "answer": "シ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["C3"] }, "answer": "ド" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["D3"] }, "answer": "レ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["E3"] }, "answer": "ミ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["F3"] }, "answer": "ファ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["G3"] }, "answer": "ソ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["A3"] }, "answer": "ラ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["B3"] }, "answer": "シ" },
+    { "question": { "type": "music_note", "clef": "bass", "note": ["C4"] }, "answer": "ド" }
+  ]
+}

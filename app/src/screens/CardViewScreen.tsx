@@ -1,5 +1,6 @@
 import { useState, type FC } from "react";
 
+import QuestionView from "../components/QuestionView";
 import type { Card } from "../types";
 
 import styles from "./CardViewScreen.module.css";
@@ -34,7 +35,9 @@ const CardViewScreen: FC<Props> = ({ cards, onFinish }) => {
         {index + 1} / {cards.length}
       </div>
       <div className={styles.card}>
-        <div className={styles.question}>{card.question}</div>
+        <div className={styles.question}>
+          <QuestionView question={card.question} />
+        </div>
         {showAnswer && <div className={styles.answer}>{card.answer}</div>}
       </div>
       <div className={styles.actions}>

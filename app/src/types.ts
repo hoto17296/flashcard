@@ -1,5 +1,18 @@
+export type Clef = "treble" | "bass";
+
+/** 五線譜に音符を表示する問題 */
+export interface MusicNoteQuestion {
+  type: "music_note";
+  clef: Clef;
+  /** 音名の配列。音名 + 変化記号（省略可）+ オクターブ。例: "C4", "F#5", "Bb3" */
+  note: string[];
+}
+
+/** 文字列の場合はテキストの問題 */
+export type Question = string | MusicNoteQuestion;
+
 export interface Card {
-  question: string;
+  question: Question;
   answer: string;
 }
 
