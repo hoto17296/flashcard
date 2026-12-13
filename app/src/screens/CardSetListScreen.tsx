@@ -23,7 +23,10 @@ const CardSetListScreen: FC<Props> = ({ cardSets, onSelect }) => {
 
   return (
     <div className="screen">
-      <h1 className={styles.appTitle}>フラッシュカード</h1>
+      <h1 className={styles.appTitle}>
+        <img src={`${import.meta.env.BASE_URL}icon.png`} alt="" className={styles.appIcon} />
+        フラッシュカード
+      </h1>
       {allTags.length > 0 && (
         <div className={styles.tagFilter}>
           {allTags.map((tag) => (
