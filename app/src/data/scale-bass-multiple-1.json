@@ -1,0 +1,169 @@
+{
+  "id": "scale-bass-multiple-1",
+  "title": "音階 (ヘ音記号, 3音) Lv.1",
+  "order": 25,
+  "tags": ["音楽"],
+  "description": "ヘ音記号の3つの音を、左から順番に読めるようになろう。五線の中と、すぐ上下の音が出題されます",
+  "cards": [
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F2", "G2", "A2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ファ ソ ラ",
+        "note": { "treble": [], "bass": ["F2", "G2", "A2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3", "D3", "E3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ド レ ミ",
+        "note": { "treble": [], "bass": ["C3", "D3", "E3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G3", "A3", "B3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ソ ラ シ",
+        "note": { "treble": [], "bass": ["G3", "A3", "B3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3", "B2", "A2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ド シ ラ",
+        "note": { "treble": [], "bass": ["C3", "B2", "A2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F3", "E3", "D3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ファ ミ レ",
+        "note": { "treble": [], "bass": ["F3", "E3", "D3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["B3", "A3", "G3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "シ ラ ソ",
+        "note": { "treble": [], "bass": ["B3", "A3", "G3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F2", "A2", "C3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ファ ラ ド",
+        "note": { "treble": [], "bass": ["F2", "A2", "C3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3", "E3", "G3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ド ミ ソ",
+        "note": { "treble": [], "bass": ["C3", "E3", "G3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["E3", "G3", "B3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ミ ソ シ",
+        "note": { "treble": [], "bass": ["E3", "G3", "B3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3", "A2", "F2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ド ラ ファ",
+        "note": { "treble": [], "bass": ["C3", "A2", "F2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G3", "E3", "C3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ソ ミ ド",
+        "note": { "treble": [], "bass": ["G3", "E3", "C3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["A3", "F3", "D3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ラ ファ レ",
+        "note": { "treble": [], "bass": ["A3", "F3", "D3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G2", "A2", "G2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ソ ラ ソ",
+        "note": { "treble": [], "bass": ["G2", "A2", "G2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3", "D3", "C3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ド レ ド",
+        "note": { "treble": [], "bass": ["C3", "D3", "C3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["E3", "F3", "E3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ミ ファ ミ",
+        "note": { "treble": [], "bass": ["E3", "F3", "E3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["A3", "B3", "A3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ラ シ ラ",
+        "note": { "treble": [], "bass": ["A3", "B3", "A3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G2", "F2", "G2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ソ ファ ソ",
+        "note": { "treble": [], "bass": ["G2", "F2", "G2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["B2", "A2", "B2"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "シ ラ シ",
+        "note": { "treble": [], "bass": ["B2", "A2", "B2"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["D3", "C3", "D3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "レ ド レ",
+        "note": { "treble": [], "bass": ["D3", "C3", "D3"] }
+      }
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G3", "F3", "G3"] } },
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ソ ファ ソ",
+        "note": { "treble": [], "bass": ["G3", "F3", "G3"] }
+      }
+    }
+  ]
+}
