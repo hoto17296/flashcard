@@ -1,5 +1,6 @@
 import { useState, type FC } from "react";
 
+import AnswerView from "../components/AnswerView";
 import QuestionView from "../components/QuestionView";
 import type { Card } from "../types";
 
@@ -28,17 +29,23 @@ const CardViewScreen: FC<Props> = ({ cards, onFinish }) => {
 
   return (
     <div className={`screen ${styles.screen}`}>
-      <button type="button" className={styles.backButton} onClick={onFinish}>
-        ← 戻る
-      </button>
-      <div className={styles.progress}>
-        {index + 1} / {cards.length}
+      <div className={styles.header}>
+        <button type="button" className={styles.backButton} onClick={onFinish}>
+          ← 戻る
+        </button>
+        <div className={styles.progress}>
+          {index + 1} / {cards.length}
+        </div>
       </div>
       <div className={styles.card}>
         <div className={styles.question}>
           <QuestionView question={card.question} />
         </div>
-        {showAnswer && <div className={styles.answer}>{card.answer}</div>}
+        {showAnswer && (
+          <div className={styles.answer}>
+            <AnswerView answer={card.answer} />
+          </div>
+        )}
       </div>
       <div className={styles.actions}>
         {!showAnswer ? (

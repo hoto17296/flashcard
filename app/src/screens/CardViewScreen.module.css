@@ -2,19 +2,23 @@
   justify-content: space-between;
 }
 
+/* 左右の列を同じ幅にして、カード番号を画面中央に置く */
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+}
+
 .backButton {
-  align-self: flex-start;
+  justify-self: start;
   font-size: 0.95rem;
   color: var(--color-primary);
-  padding: 4px 0;
-  margin-bottom: 24px;
+  padding: 8px 0;
 }
 
 .progress {
-  text-align: center;
   font-size: 0.95rem;
   color: var(--color-text-sub);
-  padding: 8px 0;
 }
 
 .card {
@@ -53,6 +57,11 @@
   border-top: 2px solid var(--color-border);
   padding-top: 28px;
   width: 100%;
+}
+
+.answer svg {
+  display: block;
+  margin-top: 16px;
 }
 
 .actions {

@@ -15,6 +15,7 @@
   --color-text-sub: #888888;
   --color-border: #e0e0e0;
   --color-answer: #1a5276;
+  --color-key-highlight: #d6408a;
   --radius: 16px;
   --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
 }

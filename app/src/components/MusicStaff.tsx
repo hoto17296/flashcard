@@ -1,7 +1,8 @@
 import type { FC } from "react";
 
-import type { Clef } from "../types";
+import type { Clef, StaffNotes } from "../types";
 import { glyphs, type Glyph } from "./musicGlyphs";
+import { parseNote } from "./note";
 
 /** 五線の間隔（glyph の座標系に合わせる） */
 const SPACE = 7.75;
@@ -26,8 +27,6 @@ const PADDING = 4;
 /** 音符の開始位置（幅の広いヘ音記号に合わせ、上下の段でそろえる） */
 const FIRST_NOTE_X = CLEF_X + Math.max(glyphs.trebleClef.w, glyphs.bassClef.w) + 10;
 
-const LETTERS = ["C", "D", "E", "F", "G", "A", "B"];
-
 interface ClefInfo {
   /** 段の第1線の y 座標 */
   staffY: number;
@@ -50,33 +49,16 @@ const CLEFS: Record<Clef, ClefInfo> = {
   },
 };
 
-interface ParsedNote {
-  /** 第1線を 0 とし、線と間を1つずつ数えた位置 */
-  pos: number;
-  accidental: Glyph | null;
-}
-
-function parseNote(note: string, clef: Clef): ParsedNote | null {
-  const m = /^([A-G])([#b]?)(\d)$/.exec(note.trim());
-  if (!m) return null;
-  const step = Number(m[3]) * 7 + LETTERS.indexOf(m[1]);
-  return {
-    pos: step - CLEFS[clef].bottomStep,
-    accidental: m[2] === "#" ? glyphs.sharp : m[2] === "b" ? glyphs.flat : null,
-  };
-}
-
 /** 段の中の位置から y 座標へ（その段の第1線が y=0、上がマイナス） */
 const posToY = (pos: number) => -pos * HALF;
 
 function layoutNotes(notes: string[], clef: Clef) {
   return notes.flatMap((note, i) => {
-    const parsed = parseNote(note, clef);
-    if (!parsed) {
-      console.error(`Invalid note: ${note}`);
-      return [];
-    }
-    const { pos, accidental } = parsed;
+    const parsed = parseNote(note);
+    if (!parsed) return [];
+    // 第1線を 0 とし、線と間を1つずつ数えた位置
+    const pos = parsed.step - CLEFS[clef].bottomStep;
+    const accidental: Glyph | null = parsed.accidental && glyphs[parsed.accidental];
     const slotX = FIRST_NOTE_X + i * SLOT_WIDTH;
     const ledgerPositions: number[] = [];
     for (let p = -2; p >= pos; p -= 2) ledgerPositions.push(p);
@@ -170,7 +152,7 @@ const Staff: FC<StaffProps> = ({ clef, layout, endX }) => {
 };
 
 interface Props {
-  notes: Record<Clef, string[]>;
+  notes: StaffNotes;
 }
 
 /** 大譜表（ト音記号とヘ音記号の2段の五線譜） */

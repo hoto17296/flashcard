@@ -7,79 +7,87 @@
   "cards": [
     {
       "question": { "type": "music_note", "note": { "treble": ["G3"], "bass": [] } },
-      "answer": "ソ"
+      "answer": { "type": "piano_keyboard", "text": "ソ", "note": { "treble": ["G3"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["A3"], "bass": [] } },
-      "answer": "ラ"
+      "answer": { "type": "piano_keyboard", "text": "ラ", "note": { "treble": ["A3"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["B3"], "bass": [] } },
-      "answer": "シ"
+      "answer": { "type": "piano_keyboard", "text": "シ", "note": { "treble": ["B3"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["C4"], "bass": [] } },
-      "answer": "ド"
+      "answer": { "type": "piano_keyboard", "text": "ド", "note": { "treble": ["C4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["D4"], "bass": [] } },
-      "answer": "レ"
+      "answer": { "type": "piano_keyboard", "text": "レ", "note": { "treble": ["D4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["E4"], "bass": [] } },
-      "answer": "ミ"
+      "answer": { "type": "piano_keyboard", "text": "ミ", "note": { "treble": ["E4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["F4"], "bass": [] } },
-      "answer": "ファ"
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ファ",
+        "note": { "treble": ["F4"], "bass": [] }
+      }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["G4"], "bass": [] } },
-      "answer": "ソ"
+      "answer": { "type": "piano_keyboard", "text": "ソ", "note": { "treble": ["G4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["A4"], "bass": [] } },
-      "answer": "ラ"
+      "answer": { "type": "piano_keyboard", "text": "ラ", "note": { "treble": ["A4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["B4"], "bass": [] } },
-      "answer": "シ"
+      "answer": { "type": "piano_keyboard", "text": "シ", "note": { "treble": ["B4"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["C5"], "bass": [] } },
-      "answer": "ド"
+      "answer": { "type": "piano_keyboard", "text": "ド", "note": { "treble": ["C5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["D5"], "bass": [] } },
-      "answer": "レ"
+      "answer": { "type": "piano_keyboard", "text": "レ", "note": { "treble": ["D5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["E5"], "bass": [] } },
-      "answer": "ミ"
+      "answer": { "type": "piano_keyboard", "text": "ミ", "note": { "treble": ["E5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["F5"], "bass": [] } },
-      "answer": "ファ"
+      "answer": {
+        "type": "piano_keyboard",
+        "text": "ファ",
+        "note": { "treble": ["F5"], "bass": [] }
+      }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["G5"], "bass": [] } },
-      "answer": "ソ"
+      "answer": { "type": "piano_keyboard", "text": "ソ", "note": { "treble": ["G5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["A5"], "bass": [] } },
-      "answer": "ラ"
+      "answer": { "type": "piano_keyboard", "text": "ラ", "note": { "treble": ["A5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["B5"], "bass": [] } },
-      "answer": "シ"
+      "answer": { "type": "piano_keyboard", "text": "シ", "note": { "treble": ["B5"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["C6"], "bass": [] } },
-      "answer": "ド"
+      "answer": { "type": "piano_keyboard", "text": "ド", "note": { "treble": ["C6"], "bass": [] } }
     },
     {
       "question": { "type": "music_note", "note": { "treble": ["D6"], "bass": [] } },
-      "answer": "レ"
+      "answer": { "type": "piano_keyboard", "text": "レ", "note": { "treble": ["D6"], "bass": [] } }
     }
   ]
 }
