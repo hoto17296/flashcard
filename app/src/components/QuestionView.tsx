@@ -11,7 +11,7 @@ const QuestionView: FC<Props> = ({ question }) => {
   if (typeof question === "string") return question;
   switch (question.type) {
     case "music_note":
-      return <MusicStaff clef={question.clef} notes={question.note} />;
+      return <MusicStaff notes={question.note} />;
   }
 };
 

@@ -1,11 +1,10 @@
 export type Clef = "treble" | "bass";
 
-/** 五線譜に音符を表示する問題 */
+/** 大譜表（ト音記号とヘ音記号の2段の五線譜）に音符を表示する問題 */
 export interface MusicNoteQuestion {
   type: "music_note";
-  clef: Clef;
-  /** 音名の配列。音名 + 変化記号（省略可）+ オクターブ。例: "C4", "F#5", "Bb3" */
-  note: string[];
+  /** 各段に表示する音名の配列（音符がない段は空配列）。音名 + 変化記号（省略可）+ オクターブ。例: "C4", "F#5", "Bb3" */
+  note: Record<Clef, string[]>;
 }
 
 /** 文字列の場合はテキストの問題 */

@@ -5,17 +5,53 @@
   "tags": ["音楽"],
   "description": "ト音記号の五線譜で、真ん中のドから上のソまでの音の読み方を覚えよう",
   "cards": [
-    { "question": { "type": "music_note", "clef": "treble", "note": ["C4"] }, "answer": "ド" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["D4"] }, "answer": "レ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["E4"] }, "answer": "ミ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["F4"] }, "answer": "ファ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["G4"] }, "answer": "ソ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["A4"] }, "answer": "ラ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["B4"] }, "answer": "シ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["C5"] }, "answer": "ド" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["D5"] }, "answer": "レ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["E5"] }, "answer": "ミ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["F5"] }, "answer": "ファ" },
-    { "question": { "type": "music_note", "clef": "treble", "note": ["G5"] }, "answer": "ソ" }
+    {
+      "question": { "type": "music_note", "note": { "treble": ["C4"], "bass": [] } },
+      "answer": "ド"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["D4"], "bass": [] } },
+      "answer": "レ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["E4"], "bass": [] } },
+      "answer": "ミ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["F4"], "bass": [] } },
+      "answer": "ファ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["G4"], "bass": [] } },
+      "answer": "ソ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["A4"], "bass": [] } },
+      "answer": "ラ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["B4"], "bass": [] } },
+      "answer": "シ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["C5"], "bass": [] } },
+      "answer": "ド"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["D5"], "bass": [] } },
+      "answer": "レ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["E5"], "bass": [] } },
+      "answer": "ミ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["F5"], "bass": [] } },
+      "answer": "ファ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["G5"], "bass": [] } },
+      "answer": "ソ"
+    }
   ]
 }
