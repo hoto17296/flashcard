@@ -40,6 +40,7 @@ function shuffle<T>(arr: T[]): T[] {
 
 const App: FC = () => {
   const [screen, setScreen] = useState<Screen>(screenFromUrl);
+  const [soundEnabled, setSoundEnabled] = useState(true);
 
   useEffect(() => {
     // 存在しない ID が指定された場合などに、URL を表示中の画面に合わせる
@@ -90,13 +91,21 @@ const App: FC = () => {
     return (
       <CardSetTopScreen
         cardSet={screen.cardSet}
+        soundEnabled={soundEnabled}
+        onChangeSoundEnabled={setSoundEnabled}
         onStart={(orderMode) => handleStart(screen.cardSet, orderMode)}
         onBack={handleBackToList}
       />
     );
   }
 
-  return <CardViewScreen cards={screen.cards} onFinish={() => handleBackToTop(screen.cardSet)} />;
+  return (
+    <CardViewScreen
+      cards={screen.cards}
+      soundEnabled={soundEnabled}
+      onFinish={() => handleBackToTop(screen.cardSet)}
+    />
+  );
 };
 
 export default App;

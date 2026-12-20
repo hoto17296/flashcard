@@ -32,7 +32,7 @@
   color: var(--color-text-sub);
 }
 
-.orderModeSelector {
+.optionSelector {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -40,12 +40,12 @@
   width: 100%;
 }
 
-.orderModeLabel {
+.optionLabel {
   font-size: 0.9rem;
   color: var(--color-text-sub);
 }
 
-.orderModeButtons {
+.optionButtons {
   display: flex;
   gap: 0;
   border-radius: 10px;
@@ -54,7 +54,7 @@
   width: 240px;
 }
 
-.orderModeButton {
+.optionButton {
   flex: 1;
   padding: 10px 0;
   font-size: 0.95rem;
@@ -66,7 +66,7 @@
     color 0.15s;
 }
 
-.orderModeButton.active {
+.optionButton.active {
   background: var(--color-primary);
   color: #fff;
 }
