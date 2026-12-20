@@ -1,9 +1,9 @@
 {
   "id": "scale-treble-single",
-  "title": "音階 (ト音記号, 単音)",
+  "title": "音階 (ト音記号, 単音) Lv.1",
   "order": 19,
   "tags": ["音楽"],
-  "description": "ト音記号の五線譜で、真ん中のドから上のソまでの音の読み方を覚えよう",
+  "description": "ト音記号の音の読み方を覚えよう。真ん中のドから、五線の少し上のラまでの音が出題されます",
   "cards": [
     {
       "question": { "type": "music_note", "note": { "treble": ["C4"], "bass": [] } },
@@ -52,6 +52,10 @@
     {
       "question": { "type": "music_note", "note": { "treble": ["G5"], "bass": [] } },
       "answer": "ソ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": ["A5"], "bass": [] } },
+      "answer": "ラ"
     }
   ]
 }

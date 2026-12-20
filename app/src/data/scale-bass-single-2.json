@@ -1,0 +1,73 @@
+{
+  "id": "scale-bass-single-2",
+  "title": "音階 (ヘ音記号, 単音) Lv.2",
+  "order": 22,
+  "tags": ["音楽"],
+  "description": "ヘ音記号の音の読み方を覚えよう。五線の下や上にはみ出した音も出題されます",
+  "cards": [
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["E2"] } },
+      "answer": "ミ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F2"] } },
+      "answer": "ファ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G2"] } },
+      "answer": "ソ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["A2"] } },
+      "answer": "ラ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["B2"] } },
+      "answer": "シ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C3"] } },
+      "answer": "ド"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["D3"] } },
+      "answer": "レ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["E3"] } },
+      "answer": "ミ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F3"] } },
+      "answer": "ファ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["G3"] } },
+      "answer": "ソ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["A3"] } },
+      "answer": "ラ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["B3"] } },
+      "answer": "シ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["C4"] } },
+      "answer": "ド"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["D4"] } },
+      "answer": "レ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["E4"] } },
+      "answer": "ミ"
+    },
+    {
+      "question": { "type": "music_note", "note": { "treble": [], "bass": ["F4"] } },
+      "answer": "ファ"
+    }
+  ]
+}
